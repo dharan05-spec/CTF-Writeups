@@ -17,8 +17,8 @@
 
 - tr --> translate
 - '|' --> it is used to combine two or more commands in single line
--'A-Za-z' --> selecting the letters
--'N-ZA-Mn-za-m' --> mapping of the letters
+- 'A-Za-z' --> selecting the letters
+- 'N-ZA-Mn-za-m' --> mapping of the letters
 
 
 ## FLAG:

@@ -24,3 +24,8 @@
 ## FLAG:
 UD{rot13_is_just_a_shift}
 
+## Evidence
+
+### ROT13 Decoding Process
+
+![ROT13 Terminal Output](screenshots/rot13-output.png)

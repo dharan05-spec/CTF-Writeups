@@ -28,4 +28,4 @@ UD{rot13_is_just_a_shift}
 
   ### ROT13 Decoding Process
 
- ![ROT13 Terminal Output](screenshots/rot13-output.png)
+ [ROT13 Terminal Output](screenshots/rot13-output.png)

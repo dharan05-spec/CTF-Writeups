@@ -26,4 +26,4 @@
  
 ## EVIDENCE :
 
-![Terminal Output](Warm-up%3Abase64-output.png)
+![Terminal Output](https://github.com/dharan05-spec/CTF-Writeups/blob/98d48e79e5f42e65b78e407e48e38459599bca74/unixdroid/Warm-up%3A%20Base64/Warm-up%3Abase64%20-output.png)

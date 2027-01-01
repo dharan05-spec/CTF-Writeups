@@ -26,4 +26,4 @@
  
 ## EVIDENCE :
 
-![TERMINAL OUTPUT](unixdroid/Warm-up: Base64/Warm-up:base64 -output.png)
+![TERMINAL OUTPUT](Warm-up: Base64/Warm-up:base64 -output.png)

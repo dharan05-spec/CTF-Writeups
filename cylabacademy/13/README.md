@@ -32,5 +32,7 @@
 
 ## EVIDENCE :
 
+[TERMINAL OUTPUT](https://github.com/dharan05-spec/CTF-Writeups/blob/932c2e49f83638071fd177f52c1a3f68de9c972a/cylabacademy/13/13-output.png)
+
 
 
